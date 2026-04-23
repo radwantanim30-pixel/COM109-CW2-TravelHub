@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner | Travel Hub</title>
+
+     <link rel="stylesheet" href="Planner.css">
+</head>
+
+<body>
+ <header>
+        <nav class="navbar">
+            <div class="logo">Travel Hub</div>
+            <ul class="nav-links">
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="Destinations.html">Destinations</a></li>
+                <li><a href="planner.html">Trip Planner</a></li>
+                <li><a href="Contact%20us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Navbar -->
+
+
+    <!-- Planner Section -->
+    <div class="planner-container">
+        <div class="planner-box">
+            <h2>Plan Your Trip ✈️</h2>
+
+            <form>
+				<select required>
+						<option value="">Travel style?</option>
+						<option>Solo</option>
+						<option>Couple</option>
+						<option>Group</option>
+						<option>Study Tour</option>
+				</select>
+                <select required>
+                    <option value="">Select Budget</option>
+                    <option>Low (£)</option>
+                    <option>Medium (££)</option>
+                    <option>Luxury (£££)</option>
+                </select>
+
+                <select required>
+                    <option value="">Select Mood</option>
+                    <option>Relax</option>
+                    <option>Adventure</option>
+                    <option>Romantic</option>
+                    <option>Night Life</option>
+                    <option>Culture</option>
+                    <option>Luxury</option>
+                </select>
+
+                <input type="date" required>
+
+                <button type="submit">Search Trips</button>
+            </form>
+
+            <p class="note">* This is a static planner</p>
+        </div>
+    </div>
+<script src="Planner.js"></script>
+</body>
+</html>
